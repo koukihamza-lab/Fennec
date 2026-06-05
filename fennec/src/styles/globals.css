@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Kufi+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@1,2&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-primary: #F7F4F0;
+    --bg-secondary: #EFEAE4;
+    --bg-card: #FFFFFF;
+    --bg-glass: rgba(247, 244, 240, 0.85);
+    --text-primary: #2C2420;
+    --text-secondary: #6B5E54;
+    --text-muted: #9E8E82;
+    --text-inverse: #FFFFFF;
+    --border-default: #E2D8CE;
+    --border-strong: #C5B8A8;
+    --brand: #C76B4A;
+    --brand-hover: #B05A3A;
+    --brand-light: #E08B6A;
+    --brand-bg: rgba(199, 107, 74, 0.10);
+    --secondary: #8BA888;
+    --secondary-hover: #7A9778;
+    --secondary-bg: rgba(139, 168, 136, 0.10);
+    --accent: #D4A04A;
+    --error: #C44444;
+    --success: #3A8A5A;
+    --glass-blur: 12px;
+    --z-dropdown: 100;
+    --z-sticky: 200;
+    --z-modal-backdrop: 300;
+    --z-modal: 400;
+    --z-toast: 500;
+    --z-tooltip: 600;
+  }
+
+  .dark {
+    --bg-primary: #1A1614;
+    --bg-secondary: #2A2420;
+    --bg-card: #221E1A;
+    --bg-glass: rgba(26, 22, 20, 0.85);
+    --text-primary: #EDE4DA;
+    --text-secondary: #A69486;
+    --text-muted: #6B5E54;
+    --text-inverse: #1A1614;
+    --border-default: #332C28;
+    --border-strong: #4A3F38;
+    --brand: #E08B6A;
+    --brand-hover: #D47A58;
+    --brand-light: #F0A080;
+    --brand-bg: rgba(224, 139, 106, 0.12);
+    --secondary: #8BA888;
+    --secondary-hover: #9AB898;
+    --secondary-bg: rgba(139, 168, 136, 0.12);
+    --accent: #D4A04A;
+    --error: #E06060;
+    --success: #4AAA7A;
+    --glass-blur: 12px;
+  }
+
+  * {
+    border-color: var(--border-default);
+  }
+
+  body {
+    @apply bg-[var(--bg-primary)] text-[var(--text-primary)] font-body antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html[dir="rtl"] {
+    text-align: right;
+  }
+
+  html[dir="rtl"] .font-display,
+  html[dir="rtl"] .font-heading,
+  html[dir="rtl"] .font-body {
+    font-family: 'Noto Kufi Arabic', sans-serif;
+  }
+}
+
+@layer components {
+  .glass {
+    background: var(--bg-glass);
+    backdrop-filter: blur(var(--glass-blur));
+    -webkit-backdrop-filter: blur(var(--glass-blur));
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .noise-bg::before {
+    content: '';
+    @apply fixed inset-0 z-[60] pointer-events-none opacity-[0.02];
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 256px 256px;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: color-mix(in srgb, var(--border-strong) 30%, transparent);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

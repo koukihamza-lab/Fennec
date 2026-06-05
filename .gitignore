@@ -1,0 +1,14 @@
+﻿node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+supabase/.temp/
+**/supabase/.temp/
+**/node_modules/
+.agents/
+esim-v1/
+skills-lock.json
+skills.txt

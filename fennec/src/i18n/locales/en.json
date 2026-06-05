@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "plans": "Plans",
+    "howItWorks": "How It Works",
+    "support": "Support",
+    "about": "About Us",
+    "login": "Log In",
+    "signup": "Sign Up",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "logout": "Log Out"
+  },
+  "hero": {
+    "headline": "The Desert Knows No Borders.",
+    "subheadline": "Tunisia's first eSIM for travelers. 190+ countries. Instant activation.",
+    "cta": "Get Your eSIM",
+    "secondaryCta": "See Coverage",
+    "badge": "eSIM for 190+ countries",
+    "searchPlaceholder": "Where are you going?",
+    "search": "Search",
+    "popular": "Popular:",
+    "statCountries": "Countries",
+    "statUsers": "Active Users",
+    "statUptime": "Uptime"
+  },
+  "plans": {
+    "title": "Choose Your Plan",
+    "search": "Search plans...",
+    "all": "All",
+    "buy": "Buy Now",
+    "details": "View Details",
+    "popular": "Popular with Tunisian travelers!",
+    "featured": "Featured plans",
+    "seeAll": "See All Plans",
+    "addToCart": "Add to Cart",
+    "countries": "countries",
+    "dataOnly": "Data only",
+    "hot": "Hot",
+    "popularBadge": "Popular",
+    "new": "New"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "subtitle": "Get connected in minutes",
+    "step1Title": "Choose Your Plan",
+    "step1Desc": "Browse plans by region or destination. Filter by data size and duration.",
+    "step2Title": "Create Your Account",
+    "step2Desc": "Quick sign-up with email. No paperwork, no store visit.",
+    "step3Title": "Choose How to Pay",
+    "step3Desc": "Pay with bank card, Flouci, Kash, or phone credit.",
+    "step4Title": "Receive Your eSIM",
+    "step4Desc": "Your eSIM arrives instantly by email and in your dashboard.",
+    "step5Title": "Scan & Activate",
+    "step5Desc": "Scan the QR code in your phone settings. Takes under 2 minutes.",
+    "step6Title": "Travel & Stay Connected",
+    "step6Desc": "Switch on arrival. Enjoy local rates in 190+ countries.",
+    "learnMore": "Learn More"
+  },
+  "whyFennec": {
+    "title": "Why FENNEC",
+    "instant": "Instant Setup",
+    "instantDesc": "eSIM delivered in under 2 minutes",
+    "countries": "190+ Countries",
+    "countriesDesc": "Coverage across the globe",
+    "payment": "Pay Local",
+    "paymentDesc": "Tunisian payment methods you trust",
+    "tunisian": "Made in TN",
+    "tunisianDesc": "Proudly Tunisian, by Tunisie Telecom"
+  },
+  "testimonials": {
+    "title": "What Travelers Say"
+  },
+  "tunisia": {
+    "title": "Proud to be Tunisian",
+    "desc": "Tunisie Telecom, Tunisia's leading telecom operator, brings you FENNEC — the first eSIM platform born in the Sahara for the world.",
+    "about": "About Us"
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "more": "More Questions"
+  },
+  "footer": {
+    "rights": "© 2026 FENNEC by Tunisie Telecom",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "fenn": {
+    "loading": "Finding the best plans for your adventure...",
+    "success": "Mabrouk! Your eSIM is ready!",
+    "empty": "No eSIMs yet. Time to explore!",
+    "error404": "Hmm... this page got lost in the Sahara.",
+    "welcome": "Marhba! Welcome to FENNEC!",
+    "chat": "Aslema! How can I help you today?"
+  },
+  "auth": {
+    "welcomeBack": "Welcome back, explorer!",
+    "noAccount": "Don't have an account?",
+    "haveAccount": "Already have an account?",
+    "forgotPassword": "Forgot password?",
+    "rememberMe": "Remember me",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "country": "Country of residence",
+    "phone": "Phone number",
+    "agreeTerms": "I agree to the Terms and Privacy Policy",
+    "newsletter": "Send me travel offers and news",
+    "orContinueWith": "Or continue with",
+    "google": "Continue with Google",
+    "facebook": "Continue with Facebook",
+    "resetPassword": "Reset Password"
+  },
+  "checkout": {
+    "review": "Review",
+    "yourInfo": "Your Info",
+    "payment": "Payment",
+    "done": "Done!",
+    "orderSummary": "Order Summary",
+    "promoCode": "Promo Code",
+    "apply": "Apply",
+    "total": "Total",
+    "continue": "Continue",
+    "payNow": "Pay Now",
+    "cardPayment": "Bank Card",
+    "flouci": "Flouci",
+    "ussd": "Phone Credit",
+    "kash": "Kash",
+    "secureBy": "Secured by Tunisie Telecom"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "myEsims": "My eSIMs",
+    "orders": "Orders",
+    "profile": "Profile",
+    "active": "Active",
+    "expires": "Expires",
+    "topUp": "Top Up",
+    "manage": "Manage",
+    "downloadQR": "Download QR Code",
+    "copyCode": "Copy Activation Code",
+    "resendEmail": "Re-send to Email",
+    "noEsims": "No eSIMs yet. Time to explore!",
+    "overview": "Overview"
+  },
+  "support": {
+    "title": "Support",
+    "chat": "Live Chat",
+    "faq": "FAQ",
+    "contact": "Contact Us",
+    "send": "Send Message"
+  }
+}

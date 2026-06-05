@@ -1,0 +1,153 @@
+{
+  "nav": {
+    "plans": "Forfaits",
+    "howItWorks": "Comment ça marche",
+    "support": "Aide",
+    "about": "À propos",
+    "login": "Connexion",
+    "signup": "Inscription",
+    "dashboard": "Tableau de bord",
+    "admin": "Admin",
+    "logout": "Déconnexion"
+  },
+  "hero": {
+    "headline": "Le Désert Ne Connaît Pas de Frontières.",
+    "subheadline": "Le premier eSIM tunisien pour les voyageurs. 190+ pays. Activation instantanée.",
+    "cta": "Obtenez votre eSIM",
+    "secondaryCta": "Voir la couverture",
+    "badge": "eSIM pour 190+ pays",
+    "searchPlaceholder": "Où allez-vous ?",
+    "search": "Rechercher",
+    "popular": "Populaire :",
+    "statCountries": "Pays",
+    "statUsers": "Utilisateurs actifs",
+    "statUptime": "Disponibilité"
+  },
+  "plans": {
+    "title": "Choisissez votre forfait",
+    "search": "Rechercher des forfaits...",
+    "all": "Tous",
+    "buy": "Acheter",
+    "details": "Voir détails",
+    "popular": "Populaire auprès des voyageurs tunisiens !",
+    "featured": "Forfaits en vedette",
+    "seeAll": "Voir tous les forfaits",
+    "addToCart": "Ajouter au panier",
+    "countries": "pays",
+    "dataOnly": "Data uniquement",
+    "hot": "Populaire",
+    "popularBadge": "Populaire",
+    "new": "Nouveau"
+  },
+  "howItWorks": {
+    "title": "Comment ça marche",
+    "subtitle": "Connectez-vous en quelques minutes",
+    "step1Title": "Choisissez votre forfait",
+    "step1Desc": "Parcourez les forfaits par région ou destination.",
+    "step2Title": "Créez votre compte",
+    "step2Desc": "Inscription rapide par email. Pas de paperasse.",
+    "step3Title": "Choisissez comment payer",
+    "step3Desc": "Payez par carte bancaire, Flouci, Kash ou crédit téléphonique.",
+    "step4Title": "Recevez votre eSIM",
+    "step4Desc": "Votre eSIM arrive instantanément par email.",
+    "step5Title": "Scannez et activez",
+    "step5Desc": "Scannez le QR code dans vos paramètres téléphone.",
+    "step6Title": "Voyagez connecté",
+    "step6Desc": "Activez à l'arrivée. Profitez des tarifs locaux.",
+    "learnMore": "En savoir plus"
+  },
+  "whyFennec": {
+    "title": "Pourquoi FENNEC",
+    "instant": "Installation instantanée",
+    "instantDesc": "eSIM livrée en moins de 2 minutes",
+    "countries": "190+ Pays",
+    "countriesDesc": "Couverture mondiale",
+    "payment": "Paiement local",
+    "paymentDesc": "Moyens de paiement tunisiens",
+    "tunisian": "Fabriqué en TN",
+    "tunisianDesc": "Fièrement tunisien, par Tunisie Telecom"
+  },
+  "testimonials": {
+    "title": "Ce que disent les voyageurs"
+  },
+  "tunisia": {
+    "title": "Fiers d'être Tunisiens",
+    "desc": "Tunisie Telecom vous présente FENNEC — la première plateforme eSIM née dans le Sahara pour le monde.",
+    "about": "À propos"
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "more": "Plus de questions"
+  },
+  "footer": {
+    "rights": "© 2026 FENNEC par Tunisie Telecom",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation"
+  },
+  "fenn": {
+    "loading": "Je cherche les meilleurs forfaits pour votre aventure...",
+    "success": "Mabrouk ! Votre eSIM est prête !",
+    "empty": "Pas encore d'eSIM. Il est temps d'explorer !",
+    "error404": "Hmm... cette page s'est perdue dans le Sahara.",
+    "welcome": "Marhba ! Bienvenue sur FENNEC !",
+    "chat": "Aslema ! Comment puis-je vous aider ?"
+  },
+  "auth": {
+    "welcomeBack": "Bon retour, explorateur !",
+    "noAccount": "Pas encore de compte ?",
+    "haveAccount": "Déjà un compte ?",
+    "forgotPassword": "Mot de passe oublié ?",
+    "rememberMe": "Se souvenir de moi",
+    "email": "Email",
+    "password": "Mot de passe",
+    "firstName": "Prénom",
+    "lastName": "Nom",
+    "country": "Pays de résidence",
+    "phone": "Numéro de téléphone",
+    "agreeTerms": "J'accepte les conditions d'utilisation",
+    "newsletter": "Recevoir les offres voyage",
+    "orContinueWith": "Ou continuer avec",
+    "google": "Continuer avec Google",
+    "facebook": "Continuer avec Facebook",
+    "resetPassword": "Réinitialiser le mot de passe"
+  },
+  "checkout": {
+    "review": "Récapitulatif",
+    "yourInfo": "Vos informations",
+    "payment": "Paiement",
+    "done": "Terminé !",
+    "orderSummary": "Récapitulatif de la commande",
+    "promoCode": "Code promo",
+    "apply": "Appliquer",
+    "total": "Total",
+    "continue": "Continuer",
+    "payNow": "Payer maintenant",
+    "cardPayment": "Carte bancaire",
+    "flouci": "Flouci",
+    "ussd": "Crédit téléphonique",
+    "kash": "Kash",
+    "secureBy": "Sécurisé par Tunisie Telecom"
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "myEsims": "Mes eSIMs",
+    "orders": "Commandes",
+    "profile": "Profil",
+    "active": "Actif",
+    "expires": "Expire le",
+    "topUp": "Recharger",
+    "manage": "Gérer",
+    "downloadQR": "Télécharger le QR Code",
+    "copyCode": "Copier le code d'activation",
+    "resendEmail": "Renvoyer par email",
+    "noEsims": "Pas encore d'eSIM. Explorez !",
+    "overview": "Aperçu"
+  },
+  "support": {
+    "title": "Aide",
+    "chat": "Chat en direct",
+    "faq": "FAQ",
+    "contact": "Nous contacter",
+    "send": "Envoyer"
+  }
+}
