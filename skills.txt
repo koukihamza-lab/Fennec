@@ -1,0 +1,6 @@
+npx skills add emilkowalski/skill
+npx impeccable skills install
+npx skills add Leonxlnx/taste-skill
+npx skills add higgsfield-ai/skills
+
+21st-dev api key : an_sk_eecb29182379a65c52f205846efa911be77ca0781d2705ea99d1fc722e06133d
